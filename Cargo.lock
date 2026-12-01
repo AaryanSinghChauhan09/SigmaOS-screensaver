@@ -339,20 +339,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "omarchy-launch-screensaver"
-version = "0.1.0"
-dependencies = [
- "anyhow",
- "clap",
- "fontdue",
- "fs2",
- "signal-hook",
- "smithay-client-toolkit",
- "ttfx",
- "wayland-client",
-]
-
-[[package]]
 name = "once_cell_polyfill"
 version = "1.70.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -429,6 +415,20 @@ name = "shlex"
 version = "2.0.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "f8fadd59c855ef2080decdef8ff161eb6661b86933c9d82e5ba29dc602a55aba"
+
+[[package]]
+name = "sigmaos-launch-screensaver"
+version = "0.1.0"
+dependencies = [
+ "anyhow",
+ "clap",
+ "fontdue",
+ "fs2",
+ "signal-hook",
+ "smithay-client-toolkit",
+ "ttfx",
+ "wayland-client",
+]
 
 [[package]]
 name = "signal-hook"
