@@ -1,6 +1,6 @@
 # SigmaOS-screensaver
 
-SigmaOS -screensaver component.
+> Forked from AaryanSinghChauhan09/SigmaOS-screensaver (MIT). See `SIGMAOS_FORK.md`.
 
 ## Overview
 
