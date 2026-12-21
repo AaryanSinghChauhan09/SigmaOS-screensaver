@@ -8,7 +8,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-screensaver
 - **Description:** > Forked from AaryanSinghChauhan09/SigmaOS-screensaver (MIT). See `SIGMAOS_FORK.md`
-- **Implementation:** Rust crate — 8 source file(s), ~2229 LOC
+- **Implementation:** Rust — 10 source file(s), ~2480 LOC + 1 shell script(s), ~79 LOC
 - **Language:** rust · **Maturity:** unknown
 - **Tests:** `tests/` present · **CI workflows:** 1
 - **Last commit:** docs: fix broken local links and missing referenced files (2026-12-21)
