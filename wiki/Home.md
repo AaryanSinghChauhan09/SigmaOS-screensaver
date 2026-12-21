@@ -2,7 +2,7 @@
 
 ## Overview
 
-`SigmaOS-screensaver` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-screensaver` — Native Wayland screensaver overlay for SigmaOS — animates branding text, dismisses on input. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
