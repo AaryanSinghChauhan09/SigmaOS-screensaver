@@ -7,12 +7,12 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-screensaver
-- **Description:** SigmaOS component (fork of omacom upstream)
+- **Description:** Native Wayland screensaver overlay for SigmaOS — animates branding text, dismisses on input
 - **Implementation:** Rust — 10 source file(s), ~2480 LOC + 1 shell script(s), ~79 LOC
 - **Language:** rust · **Maturity:** implemented
 - **Tests:** `tests/` present · **CI workflows:** 1
-- **Last commit:** docs: refresh STATUS.md what's-next + skill maturity + generated snapshots (2026-12-21)
-- **Working tree:** 1 uncommitted change(s)
+- **Last commit:** docs: normalize fork attribution + refresh README/wiki identity (2026-12-21)
+- **Working tree:** clean
 
 ## Connection status
 
