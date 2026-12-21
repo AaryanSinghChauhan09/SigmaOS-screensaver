@@ -1,7 +1,5 @@
 # SigmaOS-screensaver
 
-> Forked from AaryanSinghChauhan09/SigmaOS-screensaver (MIT). See `SIGMAOS_FORK.md`.
-
 ## Overview
 
 `SigmaOS-screensaver` is a SigmaOS component repository. It follows the fleet-wide

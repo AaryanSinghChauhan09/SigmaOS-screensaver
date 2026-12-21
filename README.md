@@ -1,7 +1,5 @@
 # SigmaOS screensaver
 
-> Forked from AaryanSinghChauhan09/SigmaOS-screensaver (MIT). See `SIGMAOS_FORK.md`.
-
 The [SigmaOS](https://sigmaos.org) screensaver: a native Wayland overlay on every display that animates your branding text with [ttfx](https://github.com/SigmaOS/ttfx) effects. A key press, click, scroll or mouse movement dismisses it.
 
 ## In SigmaOS

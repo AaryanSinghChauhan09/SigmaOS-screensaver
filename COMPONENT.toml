@@ -1,6 +1,6 @@
 [component]
 name = "screensaver"
-description = "SigmaOS component (fork of omacom upstream)"
+description = "Native Wayland screensaver overlay for SigmaOS — animates branding text, dismisses on input"
 id = "sigmaos-screensaver"
 kind = "component"
 license = "GPL-3.0-or-later"
