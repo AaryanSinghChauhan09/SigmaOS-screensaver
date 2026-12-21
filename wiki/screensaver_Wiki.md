@@ -1,6 +1,6 @@
 # SigmaOS-screensaver Component Wiki
 
-SigmaOS SigmaOS-screensaver component
+Native Wayland screensaver overlay for SigmaOS — animates branding text, dismisses on input
 
 ## Overview
 
