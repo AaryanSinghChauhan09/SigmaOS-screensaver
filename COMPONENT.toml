@@ -1,6 +1,6 @@
 [component]
 name = "screensaver"
-description = "> Forked from AaryanSinghChauhan09/SigmaOS-screensaver (MIT). See `SIGMAOS_FORK.md`"
+description = "SigmaOS component (fork of omacom upstream)"
 id = "sigmaos-screensaver"
 kind = "component"
 license = "GPL-3.0-or-later"
