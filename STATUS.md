@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS integration for SigmaOS screensaver: package management, config deployment, and CLI helpers.
+- **Description:** Native Wayland screensaver overlay for SigmaOS — animates branding text, dismisses on input
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `screensaver` · Version `0.1.0` · Kind `component` · Category `sigmaos`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
