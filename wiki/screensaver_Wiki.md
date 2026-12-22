@@ -6,7 +6,7 @@ Native Wayland screensaver overlay for SigmaOS — animates branding text, dismi
 
 SigmaOS-screensaver is a SigmaOS component. **Kind:** component · **Category:** sigmaos
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-launch-screensaver`, `sigmaos-screensaver`
 
 **Depends on:** (none)
 
